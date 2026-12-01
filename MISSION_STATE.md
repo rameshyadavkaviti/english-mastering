@@ -177,3 +177,13 @@ After submission:
 5. Maintain a measurable progress record and update this file after major sessions.
 6. Do not claim the learner has achieved C2 or 89% readiness without robust assessment evidence.
 7. Keep using English World immersion where it supports natural language production, but do not let roleplay displace exam-specific preparation during this 48-hour sprint.
+
+## Day 1 — Session 2: Listening diagnostic (2026-12-02)
+- Material: Official Oxford ELLT Stage 1 Listening Monologue — Hydration (November 2025).
+- User answers: 1 A, 2 D, 3 C, 4 A, 5 C, 6 A, 7 B, 8 D.
+- Official answers: 1 C, 2 A, 3 C, 4 B, 5 C, 6 A, 7 D, 8 D.
+- Score: 4/8 (50%).
+- Correct: Q3, Q5, Q6, Q8.
+- Incorrect: Q1 (specific detail), Q2 (main reason), Q4 (true/false interpretation), Q7 (overall message).
+- Interpretation: One short Stage 1 monologue is insufficient for a CEFR listening estimate. Current focus: precise detail recognition, distinguishing stated facts from plausible assumptions, and identifying the speaker's overall message.
+- Next: targeted listening review, then proceed to a more demanding Stage 2 dialogue under timed conditions. Continue with writing and speaking diagnostics to assess all four skills.
