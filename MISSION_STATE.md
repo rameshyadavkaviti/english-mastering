@@ -1,10 +1,10 @@
 # THE ENGLISH WORLD — MISSION STATE
 
-_Last updated: 2026-12-02 (conversation snapshot)_
+_Last updated: 2026-12-02_
 
 ## Purpose
 
-This file is the recovery point for Arash's English-learning project. If the ChatGPT conversation is lost, use this file to resume the programme without restarting or asking for information already recorded here.
+This is the recovery point for Arash's English-learning project. If the ChatGPT conversation is lost, resume from this file without restarting or asking for information already recorded here.
 
 ## Primary objective
 
@@ -23,45 +23,41 @@ This file is the recovery point for Arash's English-learning project. If the Cha
 - Known areas to work on: articles, prepositions, tenses, conditionals, passive voice, countability, sentence construction, collocations and idiomatic phrasing.
 - Wants short, teacher-like responses. Avoid long lectures and unnecessary explanations.
 - Introduce only 3–4 new vocabulary items or expressions at a time.
-- Make the learner write new vocabulary, meanings and original example sentences. The learner says writing things down helps retention.
+- Make the learner write new vocabulary, meanings and original example sentences. Writing helps retention.
 - Reuse previously taught vocabulary in later conversations without always announcing that it is a test (spaced retrieval).
-- Distinguish recognition, recall and independent usage. Only correct independent usage counts as mastery.
+- Distinguish recognition, recall and independent usage. Only independent usage counts as mastery.
 - Correct selectively. Explain the difference between grammatical correctness and naturalness.
 - Combine grammar and active-vocabulary development through realistic situations and immediate application.
 - Do not interrupt every conversational turn with lengthy grammar lessons.
-- The user also listens to **All Ears English** independently for listening practice; use this chat primarily for active writing, reading, speaking-style interaction and exam preparation.
+- The user listens to **All Ears English** independently for listening practice; use this chat primarily for active writing, reading, speaking-style interaction and exam preparation.
 
 ## Latest informal placement assessment
 
-A six-round diagnostic was conducted in this conversation. It was not an official or standardised Oxford ELLT test.
+A six-round diagnostic was conducted in conversation. It was not an official or standardised Oxford ELLT test.
 
-### Provisional estimates from that diagnostic
+### Provisional estimates
 
 | Area | Estimate |
 |---|---|
 | Overall | B1 |
 | Grammar | A2+–B1 |
 | Vocabulary | B1 |
-| Reading comprehension | B2 (based on a short, easy passage; low confidence) |
+| Reading comprehension | B2 (low confidence; initial passage was short/easy) |
 | Written expression | B1 |
 | Natural expression | B1 |
 | Complex reasoning in English | B1+ |
 
-Listening and speaking were not properly assessed. Do not claim a precise four-skill level until they have been tested.
+Listening and speaking have not yet been properly assessed. Do not claim a precise four-skill level until they have been tested.
 
-### Diagnostic answers recorded
+### Earlier diagnostic answers
 
-**Round 1 — Grammar and vocabulary (8 questions):**
-1 B, 2 C, 3 C, 4 A, 5 B, 6 A, 7 D, 8 C.
+**Round 1 — Grammar and vocabulary (8 questions):** 1 B, 2 C, 3 C, 4 A, 5 B, 6 A, 7 D, 8 C.
 
-**Round 2 — Advanced grammar and vocabulary (8 questions):**
-1 D, 2 C, 3 A, 4 B, 5 A, 6 A, 7 C, 8 B.
+**Round 2 — Advanced grammar and vocabulary (8 questions):** 1 D, 2 C, 3 A, 4 B, 5 A, 6 A, 7 C, 8 B.
 
-**Round 3 — Natural English and sentence construction (6 questions):**
-1 A, 2 A, 3 C, 4 A, 5 C, 6 C.
+**Round 3 — Natural English and sentence construction (6 questions):** 1 A, 2 A, 3 C, 4 A, 5 C, 6 C.
 
-**Round 4 — Reading comprehension (5 questions):**
-1 B, 2 C, 3 B, 4 D, 5 C.
+**Round 4 — Reading comprehension (5 questions):** 1 B, 2 C, 3 B, 4 D, 5 C.
 
 **Round 5 — Independent writing:**
 1. “i would explain them problem as the perspective of the cause of problem.”
@@ -77,7 +73,7 @@ Observed useful corrections:
 - “If I were …, I would …”
 - Work on articles, verb patterns, conditionals, prepositions and natural collocations.
 
-Do not retroactively label the multiple-choice answers as correct or incorrect unless the questions and answer key are checked. The previous assistant had not revealed the answers.
+Do not retroactively label the earlier multiple-choice answers as correct or incorrect unless the questions and answer key are checked.
 
 ## Vocabulary bank and retrieval queue
 
@@ -95,7 +91,7 @@ Words and expressions introduced so far:
 - pointless arguments
 - make a mistake
 
-Status should be tracked separately as:
+Track each separately as:
 1. Recognition — understands it when seen/heard.
 2. Recall — can retrieve it without a prompt.
 3. Independent usage — can use it accurately and naturally in a new context.
@@ -106,7 +102,7 @@ Do not mark an item mastered based only on recognition.
 
 ### Guiding strategy
 
-Prioritise exam performance and build language ability through exam practice. Learn reusable language patterns rather than isolated lists. Use a short compression loop for each target:
+Prioritise exam performance and build language ability through exam practice. Learn reusable language patterns rather than isolated lists. Use a short compression loop:
 1. Understand a concept or expression.
 2. Write an original example.
 3. Retrieve it without looking.
@@ -131,7 +127,7 @@ Prioritise exam performance and build language ability through exam practice. Le
 5. Final mock assessment.
 6. Review, light retrieval and exam preparation.
 
-The user said they can make up to 18 hours per day available. The previously recommended plan was approximately 9–11 focused study hours per day, with breaks and a full night's sleep. Do not encourage sacrificing sleep or using every waking hour.
+The user said they can make up to 18 hours per day available. Recommend approximately 9–11 focused study hours per day, with breaks and a full night's sleep. Do not encourage sacrificing sleep.
 
 ### Measurement rules
 
@@ -139,30 +135,45 @@ The user said they can make up to 18 hours per day available. The previously rec
 - Every 3 sessions: short retrieval test.
 - Every 7 sessions: comparable structured assessment.
 - Every 14 sessions: comprehensive CEFR-oriented reassessment.
-- Keep results by skill (reading, listening, writing, speaking) and compare like with like.
+- Keep results by skill and compare like with like.
 - Do not infer a precise percentage of ELLT readiness from unstandardised chat exercises.
 
-## Current mission position — RESUME HERE
+## Mission progress log
 
-**Day 1 — Session 1: Reading diagnostic.**
+### Day 1 — Session 1: Reading diagnostic — COMPLETED
 
-A reading passage titled “The paradox of technological progress” was presented with five multiple-choice questions. The learner has **not yet submitted answers**.
+The learner answered a five-question passage titled “The paradox of technological progress”.
 
-Questions/topics:
-1. Author's central argument.
-2. Inference about automation.
-3. Meaning of “accustomed to” in context.
-4. Why independent investigation is mentioned.
-5. Author's attitude to technological progress.
+Answers: **1 B, 2 A, 3 C, 4 B, 5 C.**
 
-When resuming, ask the learner to submit answers to the five reading questions (A/B/C/D). Do not restart the mission or repeat the passage unless requested. After submission, assess performance, explain only the most useful errors, record the result here in a later update, and proceed to the listening diagnostic.
+Result: **5/5 (100%)**.
 
-## Recovery instructions for the next assistant
+All five answers were correct. The task tested main argument, inference about automation, vocabulary in context (“accustomed to”), purpose of an example, and author attitude.
+
+Interpretation: promising evidence of contextual reading comprehension and inference. However, the passage was short and relatively accessible, so this is not sufficient evidence to upgrade the CEFR reading estimate. A harder, timed, longer reading test is still needed.
+
+### Current position — RESUME HERE
+
+**Day 1 — Session 2: Listening diagnostic — PENDING.**
+
+Use the official Oxford ELLT sample listening material:
+- Official sample-tests page: https://oxfordellt.com/sample-tests/
+- Official Stage 1 Hydration monologue audio: https://oxfordellt.com/wp-content/uploads/2025/11/ST_ROT_M_Hydration.mp3
+- Official question sheet: https://oxfordellt.com/wp-content/uploads/2025/11/Hydration_Listening_QUESTIONS.pdf
+
+The learner should first read the eight questions, then play the official audio once without pausing, replaying or opening the transcript. Ask for answers to questions 1–8. Do not reveal the answer key until submitted. The official sample page links separate audio, questions, answers and script; use only audio and questions for the attempt.
+
+After submission:
+1. Score the answers against the official answer sheet (retrieve it from the official sample page if needed).
+2. Analyse missed items and whether errors reflect detail, inference, vocabulary, or attention.
+3. Record score and continue to grammar/vocabulary reconstruction.
+
+## Recovery instructions
 
 1. Read this file before continuing.
 2. Confirm the goal is Oxford ELLT Digital, ultimate target C2.
 3. Keep the teaching style concise and active.
-4. Resume at Day 1, Session 1 reading diagnostic; answers are pending.
+4. Resume at Day 1, Session 2 listening diagnostic; questions are pending.
 5. Maintain a measurable progress record and update this file after major sessions.
-6. Do not claim that the learner has achieved C2 or 89% readiness without robust assessment evidence.
-7. Keep using the English World immersion where it supports natural language production, but do not let roleplay displace exam-specific preparation during this 48-hour sprint.
+6. Do not claim the learner has achieved C2 or 89% readiness without robust assessment evidence.
+7. Keep using English World immersion where it supports natural language production, but do not let roleplay displace exam-specific preparation during this 48-hour sprint.
